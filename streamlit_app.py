@@ -1,9 +1,10 @@
 import re
 import streamlit as st
 import pandas as pd
+import access_control as ac
 
 st.set_page_config(page_title='Customer Hub Admin',page_icon='🔐',layout='wide')
-# ac.initialize()
+ac.initialize()
 st.title('Customer Hub | Administrator Portal')
 st.caption('Local-network account management. Customers sign in only through the Tkinter application.')
 
